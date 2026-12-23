@@ -1,6 +1,6 @@
 # Test Results
 
- [Local setup](#1-local-lab-setup) · [Azure network and VM](#2-azure-network-and-vm) · [Security logging](#3-security-logging) · [Key Vault access](#4-key-vault-access)
+ [Local setup](#local-lab-setup) · [Azure network and VM](#azure-network-and-vm) · [Security logging](#security-logging) · [Key Vault access](#key-vault-access)
 
 ## Local lab setup
 
